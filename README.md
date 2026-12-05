@@ -2,7 +2,7 @@
 
 ![covers](/box_art/PureRGB_Covers.png?raw=true)
 
-Une amélioration puriste de Pokémon Rouge, Verte et Bleue basée sur la décompilation de pokered.
+Une amélioration de Pokémon version Rouge, Verte et Bleue, réalisée par un puriste, basée sur la décompilation de pokered.
 
 Cette version est traduite en français à partir des traductions de einstein95/pokered-fr pour les textes du jeu original et de mes propres traductions pour les textes exclusifs à pureRGB.
 Aucune autre modification sera faite, l'idée étant de rester fidèle au projet d'origine.
@@ -19,17 +19,24 @@ Pour tout autre bug ou problème en jeu, signalez-le [**ici**](https://github.co
 
 Si vous avez terminer cette romhack et voulez laisser un avis, vous pouvez le faire [**ici**](https://github.com/Vortyne/pureRGB/issues/new?assignees=&labels=review&projects=&template=review.yml&title=%5BReview%5D%3A+Summarize+your+review+here).
 
-Ceci est une amélioration puriste de Pokemon Rouge/Verte/Bleue. L'objectif est d'améliorer les jeux originaux pour une excellente rejouabilité sans introduire de mécaniques, capacités, sprites, visuels, types ou pokémon qui ont été introduits dans les jeux ultérieurs.
+Ceci est une amélioration de Pokemon version Rouge/Verte/Bleue réalisée par un puriste.
+L'objectif est d'améliorer les jeux originaux pour une excellente rejouabilité sans introduire de mécaniques, capacités, sprites, visuels, types ou pokémon qui ont été introduits dans les jeux ultérieurs.
+Considéré comme "pur" dans la mesure où cette version vise à réutiliser ou à développer de manière intéressante des idées qui existaient déjà dans les jeux de la première génération, et dans de nombreux cas, les aspects les plus réussis, uniques ou intéressants de cette première génération sont conservés, plutôt que d’y intégrer une multitude d’idées issues des jeux suivants.
+Imaginez la première génération avec une année supplémentaire de développement après 1996, c’est exactement ce à quoi ce jeu aspire.
 
 - Cela rend la majorité des 151 pokémon originaux beaucoup plus accessibles et utilisables en début de jeu, avec de meilleurs ensembles de capacités et des statistiques plus équilibrées.
-- Beaucoup de capacités du jeu ont été rééquilibrés ou modifiés. Quand je dis « rééquilibré », je veux dire « les choses inutiles ont été rendues plus utiles ! »
-- Il y a plus de capacités de type insecte, poison et spectre disponibles. L'accent est mis sur l'obtention d'un ensemble utile de capacités disponibles pour chaque pokémon du jeu.
+- Beaucoup de capacités du jeu ont été rééquilibrées ou modifiées. Quand je dis "rééquilibrées", je veux dire "les choses inutiles ont été rendues plus utiles !".
+Pour plus de clarté, il y a 165 capacités dans le jeu original, dans PurRVB, 56 sont intactes, 23 sont pratiquement identiques (léger ajustement de la précision ou de la puissance), 61 ont des changements mineurs ou des effets additionnels mineurs (changement de type, de puissance, ou ajout d'un effet existant), et 25 ont des effets nettement différents de ceux d’origine et sont plus fortement modifiées (création d'un effet totalement inédit ou changements importants).
+Ainsi, la grande majorité des capacités ne subit que des changements mineurs, voire aucun changement.
+- Davantage de capacités de type Insecte, Poison et Spectre sont disponibles. L'objectif est de proposer un ensemble de capacités utiles pour chaque Pokémon présent dans le jeu.
+- Cinq capacités ont été ajoutées, basées sur celles de la version bêta, qui remplacent ou réutilisent des capacités que les joueurs n'utiliseraient jamais ou très rarement (BELIER, CONSTRICTION, TELEKINESIE, COMBO-GRIFFE, SOUPLESSE).
+Ce sont les seules "nouvelles" capacités, même si le terme "nouvelles" n'est pas tout à fait approprié, car elles s'inspirent à la fois des capacités de la version bêta et de celles qu'elles remplacent.
 - Les sprites de face ont été mis à jour pour être pratiquement le meilleur ensemble de sprites de Rouge/Verte/Bleue/Spaceworld 1997.
 - Les 151 pokémon sont tous accessibles dans toutes les versions de ce hack.
 - Les CS peuvent être supprimées à tout moment et un nouveau code a été introduit pour prévenir les blocages en les supprimant.
 - Certains pokémon ont des types supplémentaires, par exemple, Feunard est maintenant FEU/SPECTRE au lieu de FEU. Si vous n'appréciez pas certains changements de type, vous pouvez modifier le type de n'importe quel Pokémon ou de tous auprès d'un PNJ sur la route 23 du Plateau Indigo.
 - [Nombreux petits réglages de qualité de vie et corrections de bugs](https://github.com/Valmerax/purRVB/blob/master/FEATURES.md#quality-of-life-enhancements) ont été apportés.
-- Les bugs du jeu qui peuvent être utilisés à votre avantage (comme le bug vampigraine/toxic, le bug d'Ultralaser sans tour de recharge du rayon hyper en cas de KO, etc.) sont inchangés, car ce sont des bizarreries du moteur de combat que vous pouvez utiliser à votre avantage.
+- Les bugs du jeu qui peuvent être utilisés à votre avantage (comme le bug vampigraine/toxik, le bug d'Ultralaser sans tour de recharge du rayon hyper en cas de KO, etc.) sont inchangés, car ce sont des bizarreries du moteur de combat que vous pouvez utiliser à votre avantage.
 - Mew est sous le camion comme prévu !
 - Missingno et le glitch de duplication d'objets sont intacts - mais ne corrompront plus votre sauvegarde !
 - De nombreux nouveaux modes ont été ajoutés au pokédex, comme le CAPADEX, des ensembles de capacités déverrouillables et les données de pokémon sauvages de la carte de la ville ont été ajoutées ! Vous pouvez déverrouiller le CAPADEX à Jadielle, et pouvez mettre à niveau votre carte de ville avec des données sauvages à Céladopole.
@@ -38,6 +45,7 @@ Ceci est une amélioration puriste de Pokemon Rouge/Verte/Bleue. L'objectif est 
 - Il y a une arène pour affronter à nouveau les champions d'arène et d'autres dresseurs importants après être devenu CHAMPION.
 - Entraînez rapidement vos Pokémon de bas niveau jusqu'au niveau maximum dans les CLUBS ! Vous pouvez les trouver à Carmin-sur-Mer, Céladopole et Safrania. Vous pouvez désactiver cette fonction.
 - Il y a de multiples zones secrètes à découvrir après être devenu CHAMPION. Le Jardin de LEO, l'histoire de la Team Rocket / Mewtwo, et bien d'autres...
+- RIPOSTE a été remplacé par VAMPI-POING et COUPE-VENT a été remplacé par ATTERRISSAGE. Il s’agit des seules capacités issues des jeux plus récents. Elles ont été autorisées car elles utilisent des effets qui existaient déjà dans les jeux de la première génération et rendent l'ensemble de capacités un peu plus intéressant.
 - [De nombreuses options pour améliorer le jeu visuellement et mécaniquement ont été ajoutées.](https://github.com/Valmerax/purRVB/blob/master/FEATURES.md#new-options-in-the-options-menu) **(Vous devez les activer via les options en jeu !)** Notamment :
   - Palettes de couleurs commutables (Choisissez entre les couleurs originales, les couleurs Super Gameboy ou les couleurs Pokemon Jaune dans le jeu quand vous le souhaitez ! Fonctionne sur GBC et Super Gameboy. Oui, cette romhack a un support GBC !).
   - Sprites de dos Spaceworld 1997 optionnels.
