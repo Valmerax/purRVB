@@ -115,7 +115,7 @@ DisplayElevatorFloorMenu::
 	ld a, [hl] ; which floor we're on
 	ld [wNamedObjectIndex], a
 	callfar GetFloorName
-	hlcoord 9, 1
+	hlcoord 8, 1
 	call PlaceString
 	jp EnableTextDelay
 
