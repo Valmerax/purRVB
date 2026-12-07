@@ -127,4 +127,4 @@ AlreadyOnThatFloorText:
 	text_far_end _AlreadyOnThatFloor
 
 CurrentFloorText:
-	db "Actuel: @"
+	db "Actuel:@"
