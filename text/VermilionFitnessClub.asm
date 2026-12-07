@@ -87,7 +87,7 @@ _FitnessClubChangeSettings::
 _FitnessClubAllLevelLimit::
 	text "Vos #MON ont"
 	line "tous dépassé le"
-	cont "niveau "
+	cont "niveau @"
 	text_decimal wLevelLimit, 1, 2
 	text "!<PARA>@"
 	text_end
