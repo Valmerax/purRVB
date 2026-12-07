@@ -128,7 +128,7 @@ _LearnsetTough::
 	prompt
 
 _LearnsetMystery::
-	text "Es-tu interessé"
+	text "es-tu interessé"
 	line "par la nature"
 	cont "mystérieuse de"
 	cont "@"
