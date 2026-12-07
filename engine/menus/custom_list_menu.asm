@@ -265,7 +265,7 @@ DrawSortPromptInPC::
 	cp 2
 	ret c ; no prompt if less than 2 items in pc
 	ld hl, StartItemSortPrompt
-	decoord 9, 11
+	decoord 5, 11
 	ld bc, 6
 	rst _CopyData
 	ret
@@ -278,7 +278,7 @@ StartItemSortPrompt:
 
 GetBillsPCMenuPrompt:
 	ld a, [wCurrentMenuItem]
-	hlcoord 7, 11
+	hlcoord 6, 11
 	and a
 	jr z, .view
 	cp 3 ; change box option
