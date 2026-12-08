@@ -108,7 +108,7 @@ La cinquième page contient plusieurs options supplémentaires.
 - Vous pouvez réduire l'intensité des effets de clignotement pendant les combats.
 - Vous pouvez choisir entre les unités impériales et métriques utilisées dans les informations du Pokédex.
 
-## Améliorations de confort de jeu
+## Améliorations du confort de jeu
 - Les évolutions par pierre et par échange disposent d'un moveset complet.
 - Les Pokémon évoluant par échange évoluent au niveau 37.
 - Les déplacements dans le monde extérieur sont plus fluides.

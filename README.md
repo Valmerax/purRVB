@@ -35,7 +35,7 @@ Ce sont les seules "nouvelles" capacités, même si le terme "nouvelles" n'est p
 - Les 151 pokémon sont tous accessibles dans toutes les versions de ce hack.
 - Les CS peuvent être supprimées à tout moment et un nouveau code a été introduit pour prévenir les blocages en les supprimant.
 - Certains pokémon ont des types supplémentaires, par exemple, Feunard est maintenant FEU/SPECTRE au lieu de FEU. Si vous n'appréciez pas certains changements de type, vous pouvez modifier le type de n'importe quel Pokémon ou de tous auprès d'un PNJ sur la route 23 du Plateau Indigo.
-- [Nombreux petits réglages de qualité de vie et corrections de bugs](https://github.com/Valmerax/purRVB/blob/master/FEATURES.md#quality-of-life-enhancements) ont été apportés.
+- [Nombreux petits réglages de qualité de vie et corrections de bugs](https://github.com/Valmerax/purRVB/blob/master/FEATURES.md#améliorations-du-confort-de-jeu) ont été apportés.
 - Les bugs du jeu qui peuvent être utilisés à votre avantage (comme le bug vampigraine/toxik, le bug d'Ultralaser sans tour de recharge du rayon hyper en cas de KO, etc.) sont inchangés, car ce sont des bizarreries du moteur de combat que vous pouvez utiliser à votre avantage.
 - Mew est sous le camion comme prévu !
 - Missingno et le glitch de duplication d'objets sont intacts - mais ne corrompront plus votre sauvegarde !
@@ -46,7 +46,7 @@ Ce sont les seules "nouvelles" capacités, même si le terme "nouvelles" n'est p
 - Entraînez rapidement vos Pokémon de bas niveau jusqu'au niveau maximum dans les CLUBS ! Vous pouvez les trouver à Carmin-sur-Mer, Céladopole et Safrania. Vous pouvez désactiver cette fonction.
 - Il y a de multiples zones secrètes à découvrir après être devenu CHAMPION. Le Jardin de LEO, l'histoire de la Team Rocket / Mewtwo, et bien d'autres...
 - RIPOSTE a été remplacé par VAMPI-POING et COUPE-VENT a été remplacé par ATTERRISSAGE. Il s’agit des seules capacités issues des jeux plus récents. Elles ont été autorisées car elles utilisent des effets qui existaient déjà dans les jeux de la première génération et rendent l'ensemble de capacités un peu plus intéressant.
-- [De nombreuses options pour améliorer le jeu visuellement et mécaniquement ont été ajoutées.](https://github.com/Valmerax/purRVB/blob/master/FEATURES.md#new-options-in-the-options-menu) **(Vous devez les activer via les options en jeu !)** Notamment :
+- [De nombreuses options pour améliorer le jeu visuellement et mécaniquement ont été ajoutées.](https://github.com/Valmerax/purRVB/blob/master/FEATURES.md#nouvelles-options-dans-le-menu-options) **(Vous devez les activer via les options en jeu !)** Notamment :
   - Palettes de couleurs commutables (Choisissez entre les couleurs originales, les couleurs Super Gameboy ou les couleurs Pokemon Jaune dans le jeu quand vous le souhaitez ! Fonctionne sur GBC et Super Gameboy. Oui, cette romhack a un support GBC !).
   - Sprites de dos Spaceworld 1997 optionnels.
   - Sprites de menu améliorés/icônes optionnels.
